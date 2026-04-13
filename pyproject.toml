@@ -36,9 +36,9 @@ dependencies = ["sphinx>=7.0.0", "typesense>=0.21.0", "beautifulsoup4>=4.12.0"]
 
 [project.optional-dependencies]
 # Pagefind backend - bundles the pagefind binary (no Node.js required)
-pagefind = ["pagefind>=1.0.0"]
+pagefind = ["pagefind>=1.5.2"]
 # All optional backends
-all = ["pagefind>=1.0.0"]
+all = ["pagefind>=1.5.2"]
 
 [project.urls]
 Homepage = "https://github.com/JacobCoffee/sphinx-typesense"
