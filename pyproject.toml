@@ -71,7 +71,7 @@ examples = [
     "sphinx_rtd_theme>=3.0.0",
     "furo>=2024.0.0",
     "pydata-sphinx-theme>=0.16.0",
-    "sphinx-book-theme>=1.1.0",
+    "sphinx-book-theme>=1.1.4",
     "litestar>=2.0.0",
     "pydantic[email]>=2.0.0",
 ]
