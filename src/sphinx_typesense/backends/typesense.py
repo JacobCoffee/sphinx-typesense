@@ -473,7 +473,8 @@ class TypesenseBackend(SearchBackend):
         url = f"{url_base}#{anchor}" if anchor else url_base
 
         # Create unique document ID using SHA256 hash
-        doc_id = hashlib.sha256(f"{url}:{content[:100]}".encode()).hexdigest()[:32]
+        language = self.app.config.language or "en"
+        doc_id = hashlib.sha256(f"{url}:{content[:100]}:{language}".encode()).hexdigest()[:32]
 
         return {
             "id": doc_id,
